@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Rijalul Fajr",
+    "slug": "rijalul-fajr",
+    "version": "1.0.0",
+    "orientation": "default",
+    "scheme": "rijalulfajr",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#042A20"
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
